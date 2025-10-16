@@ -76,7 +76,7 @@ export const AccomplishmentDetail: React.FC = () => {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -30 }}
             transition={{ duration: 0.6, ease: "easeInOut" }}
-            className="min-h-screen bg-gradient-to-br from-gray-900 via-slate-900 to-black text-gray-100 p-6 pt-24"
+            className="w-full min-h-screen bg-gradient-to-br from-gray-900 via-slate-900 to-black text-gray-100 p-6 pt-24"
         >
             {/* 🔙 Back Button */}
             <div className="mb-8 flex items-center justify-between">
